@@ -1,9 +1,9 @@
 # Can You Hear a Genre? Predicting and Clustering Music Genres from Spotify Audio Features
 
-DATASCI 507 Final Project
+DATASCI 507 Final Project,
 The report (IEEE format) is `Final_Report.pdf`.
 
-**Question.** 
+**Question** 
 1. How accurately can audio features alone classify eight genres, and which model family works best?
 2. Which genres are confused, and which features matter?
 3. Do KMeans clusters recover the genre labels?
