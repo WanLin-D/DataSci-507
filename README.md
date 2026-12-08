@@ -32,21 +32,6 @@ The notebook reads it directly from Hugging Face, so **an internet connection is
 no data file is stored in this repository. See the dataset card for the license and terms of use.
 The analysis uses eight genres: chill, classical, jazz, hip-hop, country, rock, pop and romance.
 
-## Setup
-Tested with Python 3.12 and 3.14.
-
-    python -m venv .venv
-    .venv\Scripts\activate          # Windows   (macOS/Linux: source .venv/bin/activate)
-    pip install -r requirements.txt
-
-## How to run
-1. Open the notebook in VS Code (Jupyter extension) or JupyterLab and select the environment
-   created above.
-2. Run all cells from top to bottom (Restart and Run All).
-3. Runtime is about 8 minutes on a laptop CPU. No GPU is needed.
-
-Tables and figures are displayed inside the notebook.
-
 ## Notebook outline
 Setup and data loading, exploratory analysis, selection of the eight genres, duplicate audit and
 cleaning rule, effect of duplicates (twin rate and four cleaning/splitting set-ups), EDA on the
