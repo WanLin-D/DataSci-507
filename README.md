@@ -1,6 +1,6 @@
 # Can You Hear a Genre? Predicting and Clustering Music Genres from Spotify Audio Features
 
-DATASCI 507 Final Project, University of Michigan. Author: Wan-Lin Lin.
+DATASCI 507 Final Project
 The report (IEEE format) is `Final_Report.pdf`.
 
 **Question.** 
