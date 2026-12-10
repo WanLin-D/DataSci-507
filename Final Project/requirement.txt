@@ -1,0 +1,14 @@
+# Core analysis
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+# Plots
+matplotlib>=3.8
+seaborn>=0.13
+# Needed by pd.read_csv("hf://...") to read the dataset from Hugging Face
+huggingface_hub>=0.23
+fsspec>=2024.3
+# Needed to run the notebook (display() is used for tables)
+ipykernel>=6.29
+ipython>=8.0
