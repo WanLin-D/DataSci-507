@@ -1,1 +1,1 @@
-
+This repository contains coursework and materials for DATA SCI 507, including homework assignments, in-class practice exercises, and the final project. It serves as a collection of my work and learning experiences throughout the course.
