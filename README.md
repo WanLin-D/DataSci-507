@@ -22,7 +22,7 @@ The report (IEEE format) is `Final_Report.pdf`.
 |---|---|
 | `DataSci_507_Final_Project.ipynb` | Complete analysis notebook (data loading, EDA, duplicate audit, modeling, error analysis, feature importance, clustering, robustness) |
 | `requirements.txt` | Python packages |
-| `Final_Report.pdf` | Project report |
+| `Summary_Report.pdf` | Project report |
 
 ## Data
 Hugging Face dataset
